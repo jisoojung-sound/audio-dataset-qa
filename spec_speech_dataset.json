@@ -1,0 +1,16 @@
+{
+  "_comment": "Example delivery spec: 48 kHz / 24-bit mono speech dataset, OTT-style loudness",
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "channels": 1,
+  "min_duration_s": 1.0,
+  "max_duration_s": 30.0,
+  "lufs_target": -23.0,
+  "lufs_tolerance": 1.0,
+  "max_true_peak_dbtp": -2.0,
+  "no_clipping": true,
+  "max_noise_floor_dbfs": -55.0,
+  "max_lead_silence_s": 0.5,
+  "max_tail_silence_s": 1.0,
+  "max_dc_offset": 0.002
+}
